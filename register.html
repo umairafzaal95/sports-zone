@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SportsZone | Register / Login</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="logo">Sports<span>Zone</span></div>
+      <input type="checkbox" id="menu-check">
+      <label for="menu-check" class="menu-btn">&#9776;</label>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="register.html" class="active">Register / Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner"><h1>Register / <span>Login</span></h1></section>
+
+    <section class="container two-col">
+      <form class="form-box" action="#" method="post">
+        <h2>Create an Account</h2>
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" required>
+        <label for="remail">Email</label>
+        <input type="email" id="remail" name="remail" required>
+        <label for="rpass">Password</label>
+        <input type="password" id="rpass" name="rpass" minlength="6" required>
+        <label for="cpass">Confirm Password</label>
+        <input type="password" id="cpass" name="cpass" minlength="6" required>
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" required>
+
+        <fieldset>
+          <legend>Gender</legend>
+          <input type="radio" id="male" name="gender" value="male" required><label for="male" style="display:inline">Male</label>
+          <input type="radio" id="female" name="gender" value="female"><label for="female" style="display:inline">Female</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Favorite Sports</legend>
+          <input type="checkbox" id="s1" name="sport" value="cricket"><label for="s1" style="display:inline">Cricket</label>
+          <input type="checkbox" id="s2" name="sport" value="football"><label for="s2" style="display:inline">Football</label>
+          <input type="checkbox" id="s3" name="sport" value="basketball"><label for="s3" style="display:inline">Basketball</label>
+          <input type="checkbox" id="s4" name="sport" value="tennis"><label for="s4" style="display:inline">Tennis</label>
+        </fieldset>
+
+        <label for="city">City</label>
+        <select id="city" name="city">
+          <option>Islamabad</option><option>Rawalpindi</option><option>Lahore</option><option>Karachi</option><option>Peshawar</option>
+        </select>
+        <label for="plan">Membership Plan</label>
+        <select id="plan" name="plan">
+          <option>Basic</option><option>Standard</option><option>Premium</option>
+        </select>
+        <p style="margin-top:12px"><input type="checkbox" id="terms" required style="margin-left:0"><label for="terms" style="display:inline">I accept the Terms &amp; Conditions</label></p>
+        <button type="submit" class="btn">Register</button>
+      </form>
+
+      <form class="form-box" action="#" method="post">
+        <h2>Member Login</h2>
+        <label for="lemail">Email</label>
+        <input type="email" id="lemail" name="lemail" required>
+        <label for="lpass">Password</label>
+        <input type="password" id="lpass" name="lpass" required>
+        <p style="margin-top:12px"><input type="checkbox" id="remember" style="margin-left:0"><label for="remember" style="display:inline">Remember me</label></p>
+        <button type="submit" class="btn">Login</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+    <p>&copy; 2026 SportsZone. All rights reserved. | Follow us: <a href="https://www.facebook.com" target="_blank">Facebook</a><a href="https://www.instagram.com" target="_blank">Instagram</a></p>
+  </footer>
+</body>
+</html>
